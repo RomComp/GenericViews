@@ -1,0 +1,88 @@
+
+
+.post-entry {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.post-entry:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.post-entry h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.post-entry h2 a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.post-entry h2 a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.post-entry p {
+    color: #6c757d;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Action links styling */
+.post-entry + a {
+    display: inline-block;
+    margin-right: 1rem;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.post-entry + a[href*="blog_update"] {
+    background-color: #ffc107;
+    color: #212529;
+    border: 1px solid #ffc107;
+}
+
+.post-entry + a[href*="blog_update"]:hover {
+    background-color: #e0a800;
+    color: #212529;
+}
+
+.post-entry + a[href*="blog_delete"] {
+    background-color: #dc3545;
+    color: #ffffff;
+    border: 1px solid #dc3545;
+}
+
+.post-entry + a[href*="blog_delete"]:hover {
+    background-color: #c82333;
+    color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+    .post-entry {
+        padding: 1rem;
+    }
+    .post-entry h2 {
+        font-size: 1.25rem;
+    }
+    .post-entry + a {
+        display: block;
+        margin-bottom: 0.5rem;
+        text-align: center;
+    }
+}
+
+
